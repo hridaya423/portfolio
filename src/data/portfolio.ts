@@ -4,7 +4,7 @@ export const projects = DATA.projects.map((project) => ({
   ...project,
   alt: `${project.title} interface`,
   // Link to the launch post rather than autoplaying the launch film.
-  launch: (project as { launch?: { x: string; linkedin: string } }).launch,
+  launch: (project as { launch?: { x?: string; linkedin?: string; reddit?: string } }).launch,
 }));
 
 export type IndexEntry = {
@@ -18,6 +18,24 @@ export type IndexEntry = {
 };
 const gh = (name: string) => `https://github.com/hridaya423/${name}`;
 const moreProjects: IndexEntry[] = [
+  {
+    id: "revise",
+    image: { src: "/revise-project.jpg", width: 3040, height: 2036 },
+    title: "Revise with the Past",
+    question: "revision started with real exam questions?",
+    description: "Crops real GCSE past-paper questions into custom practice papers by topic, marks and time, then checks your photographed answers against the mark scheme.",
+    href: "https://revise.hridya.tech",
+    repo: gh("revisewiththepast"),
+  },
+  {
+    id: "coralytics",
+    image: { src: "/projects/coralytics.jpg", width: 2160, height: 1350 },
+    title: "Coralytics",
+    question: "we checked future heat before planting coral?",
+    description: "An open map ranking 18,445 coral reefs by whether restoration will survive future heat, paired with breeding tolerance targets, local pressures and 3D reef scans. Winner at Nucleate UK's EcoHack.",
+    href: "https://coralytics.pages.dev",
+    repo: gh("reef-margin"),
+  },
   {
     id: "cue",
     image: { src: "/cue-site.png", width: 3024, height: 1890 },
@@ -149,7 +167,7 @@ export type PortfolioEvent = {
   description: string;
   href: string;
   game?: { title: string; href?: string; repo: string };
-  project?: { title: string; repo: string; story?: string };
+  project?: { title: string; href?: string; repo: string; story?: string };
   award?: string;
   // Defaults to the city, for events that weren't a trip.
   label?: string;
@@ -157,6 +175,26 @@ export type PortfolioEvent = {
   lead?: boolean;
 };
 export const events: PortfolioEvent[] = [
+  {
+    id: "ecohack",
+    city: "London",
+    country: "United Kingdom",
+    title: "EcoHack",
+    date: "20–22 November 2026",
+    description:
+      "Built Coralytics at EcoHack in London, hosted by Nucleate UK and ARIA. Most coral restoration sites are picked without checking future heat: Coralytics scores 18,445 reefs on bleaching risk, calculates the extra heat tolerance bred coral needs to hold, and pairs each cell with local pressures and a 3D reef scan. We won.",
+    href: "https://nucleate.org/chapters/united-kingdom/",
+    project: {
+      title: "Coralytics",
+      href: "https://coralytics.pages.dev",
+      repo: "https://github.com/hridaya423/reef-margin",
+      story: "coralytics",
+    },
+    award: "Winner",
+    label: "EcoHack",
+    cloud: "WINNER",
+    lead: true,
+  },
   {
     id: "problem-day",
     city: "London",
@@ -197,7 +235,6 @@ export const events: PortfolioEvent[] = [
     award: "1st place",
     label: "Reinvent the Wheel",
     cloud: "1ST",
-    lead: true,
   },
   {
     id: "open-sauce",

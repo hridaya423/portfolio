@@ -66,6 +66,12 @@ export function Events({ entries }: { entries: PortfolioEvent[] }) {
                         <ArrowRight size={16} />
                       </a>
                     )}
+                    {event.project?.href && (
+                      <a href={event.project.href}>
+                        Open {event.project.title}
+                        <ArrowRight size={16} />
+                      </a>
+                    )}
                     {event.project?.story && (
                       <Link href={`/projects/${event.project.story}`}>
                         How {event.project.title} works

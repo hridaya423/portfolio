@@ -68,7 +68,7 @@ export function personNode() {
     url: SITE_URL,
     image: `${SITE_URL}${DATA.avatarUrl}`,
     description: DATA.description,
-    disambiguatingDescription: "AI engineer and software builder in London; author of Lexis, Foundry and Perry",
+    disambiguatingDescription: "AI engineer and software builder in London; author of phonedriver, Lexis and Foundry",
     jobTitle: "AI Engineer",
     worksFor: { "@type": "Organization", name: "Silver Suits AI", url: "https://www.silversuits.ai" },
     homeLocation: { "@type": "Place", name: DATA.location },

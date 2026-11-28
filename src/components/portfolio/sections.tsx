@@ -60,20 +60,33 @@ export async function Projects() {
                   </a>
                   {project.launch && (
                     <div className="launch-links">
-                      <a
-                        href={project.launch.x}
-                        className="media-button"
-                        aria-label={`${project.title} launch post on X`}
-                      >
-                        <Icons.x width={16} height={16} aria-hidden="true" />
-                      </a>
-                      <a
-                        href={project.launch.linkedin}
-                        className="media-button"
-                        aria-label={`${project.title} launch post on LinkedIn`}
-                      >
-                        <Icons.linkedin width={17} height={17} aria-hidden="true" />
-                      </a>
+                      {project.launch.x && (
+                        <a
+                          href={project.launch.x}
+                          className="media-button"
+                          aria-label={`${project.title} launch post on X`}
+                        >
+                          <Icons.x width={16} height={16} aria-hidden="true" />
+                        </a>
+                      )}
+                      {project.launch.linkedin && (
+                        <a
+                          href={project.launch.linkedin}
+                          className="media-button"
+                          aria-label={`${project.title} launch post on LinkedIn`}
+                        >
+                          <Icons.linkedin width={17} height={17} aria-hidden="true" />
+                        </a>
+                      )}
+                      {project.launch.reddit && (
+                        <a
+                          href={project.launch.reddit}
+                          className="media-button"
+                          aria-label={`${project.title} launch post on Reddit`}
+                        >
+                          <Icons.reddit width={18} height={18} aria-hidden="true" />
+                        </a>
+                      )}
                     </div>
                   )}
                   {project.repo && (

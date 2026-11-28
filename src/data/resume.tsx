@@ -8,7 +8,7 @@ export const DATA = {
   location: "London, UK",
   locationLink: "https://www.google.com/maps/place/London,+UK",
   description:
-    "Hridya Agrawal is an AI engineer in London building voice agents for banks, native Mac apps, developer tools and games, including Lexis, Foundry and Perry.",
+    "Hridya Agrawal is an AI engineer in London building voice agents for banks, native Mac apps, developer tools and games, including phonedriver, Lexis and Foundry.",
   summary:
     "",
   avatarUrl: "/me.png",
@@ -110,6 +110,21 @@ export const DATA = {
   ],
   projects: [
     {
+      id: "phonedriver",
+      previewWidth: 3024,
+      previewHeight: 1890,
+      question: "your coding agent could use a phone?",
+      title: "phonedriver",
+      description: "An MCP server and CLI that lets Claude Code, Codex or Cursor drive an Android phone or iPhone. Reads the screen as numbered text, uses 6.9x fewer tokens than mobile-mcp, and asks before it pays.",
+      image: "/projects/phonedriver.jpg",
+      href: "https://phonedriver.dev",
+      repo: "https://github.com/hridaya423/phonedriver",
+      launch: {
+        reddit: "https://www.reddit.com/r/ClaudeAI/comments/1y0ebe2/i_gave_claude_a_phone/",
+      },
+      technologies: ["Rust", "MCP", "Android", "iOS"],
+    },
+    {
       id: "lexis",
       previewWidth: 3024,
       previewHeight: 1890,
@@ -148,18 +163,6 @@ export const DATA = {
       href: "https://silkreel.hridya.tech",
       repo: "https://github.com/hridaya423/silkreel",
       technologies: ["KiCad", "TypeScript", "Open Source"],
-    },
-    {
-      id: "revise",
-      previewWidth: 3040,
-      previewHeight: 2036,
-      question: "revision started with real exam questions?",
-      title: "Revise with the Past",
-      description: "Crops real GCSE past-paper questions into custom practice papers by topic, marks and time, then checks your photographed answers against the mark scheme.",
-      image: "/revise-project.jpg",
-      href: "https://revise.hridya.tech",
-      repo: "https://github.com/hridaya423/revisewiththepast",
-      technologies: ["Next.js", "TypeScript", "Education"],
     },
   ],
   hackathons: [
