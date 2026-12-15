@@ -176,6 +176,20 @@ export type PortfolioEvent = {
 };
 export const events: PortfolioEvent[] = [
   {
+    id: "gaming-hack",
+    city: "London",
+    country: "United Kingdom",
+    title: "Gaming Hack: Play with Purposes",
+    date: "6 December 2026",
+    description:
+      "Mukesh Agrawal and I built The Hush in a day in London. You start in the dark. Send out a sonar ping and the next ledge lights up just long enough to plan your jump. We used Mirelo to make the pings and echoes that guide you through each level.",
+    href: "https://luma.com/eh93qaxe",
+    award: "Best Use of Mirelo",
+    label: "The Hush",
+    cloud: "SONAR",
+    lead: true,
+  },
+  {
     id: "ecohack",
     city: "London",
     country: "United Kingdom",
@@ -193,7 +207,6 @@ export const events: PortfolioEvent[] = [
     award: "Winner",
     label: "EcoHack",
     cloud: "WINNER",
-    lead: true,
   },
   {
     id: "problem-day",

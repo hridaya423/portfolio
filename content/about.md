@@ -1,7 +1,7 @@
 ---
 title: "About"
 description: "I'm Hridya Agrawal, an AI engineer in London building voice agents for banks at Silver Suits AI, plus Mac apps, developer tools and games in my own time."
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-15"
 ---
 
 I'm Hridya Agrawal, an AI engineer living in London. During the week I work at [Silver Suits AI](https://www.silversuits.ai), building autonomous voice agents for banks. Most of my spare time goes into Mac apps, developer tools, small-model experiments and the occasional game, along with write-ups explaining how each one works and where it breaks.
@@ -36,6 +36,8 @@ Every project below has its own write-up with the approach, real measurements, a
 - [Neurix](/projects/neurix): a Scratch-style block editor where AI generates and explains editable blocks instead of dumping raw code.
 
 ## Hackathons and trips
+
+On 6 December 2026, Mukesh Agrawal and I won [Best Use of Mirelo](https://www.linkedin.com/feed/update/urn:li:activity:7536826441502511104/) at Gaming Hack: Play with Purposes in London. We built The Hush, a platformer you play in the dark. Each sonar ping gives you a glimpse of the next jump before the level goes black again.
 
 In November 2026, we built Coralytics at EcoHack in London (20–22 November), hosted by Nucleate UK and ARIA around ecosystem resilience, and won.
 
