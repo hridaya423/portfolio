@@ -13,6 +13,7 @@ const WALL = 9;
 
 // Everything the page has said, as the modules around the greeting read it.
 const WORDS: [string, string][] = [
+  ["KELVIN", "PCB EDIT"],
   ["PHONEDRV", "6.9X TOK"],
   ["LEXIS", "ASK->RUN"],
   ["FOUNDRY", "-81% RAM"],

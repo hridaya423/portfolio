@@ -1,7 +1,7 @@
 ---
 title: "About"
 description: "I'm Hridya Agrawal, an AI engineer in London building voice agents for banks at Silver Suits AI, plus Mac apps, developer tools and games in my own time."
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-24"
 ---
 
 I'm Hridya Agrawal, an AI engineer living in London. During the week I work at [Silver Suits AI](https://www.silversuits.ai), building autonomous voice agents for banks. Most of my spare time goes into Mac apps, developer tools, small-model experiments and the occasional game, along with write-ups explaining how each one works and where it breaks.
@@ -16,6 +16,7 @@ Outside that, I've volunteered with [Hack Club](https://hackclub.com) since Augu
 
 Every project below has its own write-up with the approach, real measurements, and what still doesn't work well.
 
+- [Kelvin](/projects/kelvin): a free PCB editor in Rust that opens and saves KiCad 10 projects, runs a design rule check on a Jetson baseboard in 1.39 seconds against KiCad's 29, and lets coding agents edit the open board.
 - [phonedriver](/projects/phonedriver): an MCP server and CLI that lets Claude Code, Codex or Cursor drive an Android phone or iPhone by reading the screen as numbered text, using 6.9x fewer tokens than `mobile-mcp` and asking before it pays.
 - [Lexis](/projects/lexis): turns plain English in your terminal into a shell command using a small local model, with ordinary code checking risk before anything runs.
 - [Foundry](/projects/foundry): a native Swift launcher for macOS that used about 81% less memory than Raycast in my benchmarks.

@@ -8,7 +8,7 @@ export const DATA = {
   location: "London, UK",
   locationLink: "https://www.google.com/maps/place/London,+UK",
   description:
-    "Hridya Agrawal is an AI engineer in London building voice agents for banks, native Mac apps, developer tools and games, including phonedriver, Lexis and Foundry.",
+    "Hridya Agrawal is an AI engineer in London building voice agents for banks, native Mac apps, developer tools and games, including Kelvin, phonedriver and Lexis.",
   summary:
     "",
   avatarUrl: "/me.png",
@@ -109,6 +109,18 @@ export const DATA = {
   education: [
   ],
   projects: [
+    {
+      id: "kelvin",
+      previewWidth: 3024,
+      previewHeight: 1890,
+      question: "checking a circuit board took seconds?",
+      title: "Kelvin",
+      description: "A free PCB editor in Rust for KiCad projects. Schematic, board and 3D share one window, and Claude Code or Codex can edit too.",
+      image: "/projects/kelvin.jpg",
+      href: "https://trykelvin.app",
+      repo: "https://github.com/hridaya423/kelvin",
+      technologies: ["Rust", "KiCad", "MCP", "Open Source"],
+    },
     {
       id: "phonedriver",
       previewWidth: 3024,

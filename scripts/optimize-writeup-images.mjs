@@ -8,6 +8,7 @@ for (const file of [
   "public/foundry-hero.png",
   "public/cue-site.png",
   "public/revise-project.jpg",
+  "public/projects/kelvin/app.jpg",
   "public/projects/silkreel.jpg",
   "public/projects/perry.jpg",
   "public/projects/perry/hero.jpg",

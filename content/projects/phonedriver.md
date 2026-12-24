@@ -18,7 +18,7 @@ Most of what lives on a phone has no API. If you want a coding agent to test you
 
 I built phonedriver in Rust so Claude Code, Codex, Cursor or any MCP client can use an Android phone or iPhone directly. In the demo I shared on [r/ClaudeAI](https://www.reddit.com/r/ClaudeAI/comments/1y0ebe2/i_gave_claude_a_phone/) and [r/ClaudeCode](https://www.reddit.com/r/ClaudeCode/comments/1xvla12/i_gave_claude_code_a_phone/), Claude opens `dominos.co.uk` on an Android phone, finds the shop nearest Leicester Square, fills the basket and guest checkout, taps `Buy with GPay`, and stops to ask before spending anything. Those posts took the repository to around 450 stars on GitHub.
 
-![The phonedriver homepage showing how an AI agent reads a phone screen as numbered text and asks before paying.](/projects/phonedriver.jpg)
+![The phonedriver homepage: "Give your AI agent control of Android and iOS", above the npx command that starts it.](/projects/phonedriver.jpg)
 
 ## Reading a phone as text, not pictures
 
